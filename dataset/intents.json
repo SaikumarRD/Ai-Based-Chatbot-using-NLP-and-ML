@@ -1,0 +1,274 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening", "good afternoon", "howdy", "what's up", "greetings"],
+      "responses": ["Hello! Welcome to Vivekanand Institute of Management. How can I assist you?", "Hi there! How can I help you today?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "take care", "talk later", "exit", "quit"],
+      "responses": ["Goodbye! Have a great day.", "See you soon! Feel free to return if you have more questions."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thank you", "thanks", "thank you so much", "thanks a lot", "appreciate it"],
+      "responses": ["You're welcome!", "Happy to help!", "Anytime! Let me know if you need anything else."]
+    },
+    {
+      "tag": "courses",
+      "patterns": ["courses", "what courses are offered", "programs available", "bca", "bbm", "bcom", "which programs", "list of courses", "degree programs"],
+      "responses": ["We offer BCA (Bachelor of Computer Applications), BBM (Bachelor of Business Management), and BCom (Bachelor of Commerce) programs."]
+    },
+    {
+      "tag": "fees",
+      "patterns": ["fee", "fees", "fee structure", "how much fee", "course fee", "semester fee", "annual fee", "tuition fee", "total fee"],
+      "responses": ["The fee is Rs. 35,000 per semester for all courses. For detailed fee structure, please contact the admission office."]
+    },
+    {
+      "tag": "eligibility",
+      "patterns": ["eligibility", "who can apply", "admission criteria", "qualification", "12th required", "minimum marks", "who is eligible", "requirements"],
+      "responses": ["Students who have passed 12th (PU) in Science, Arts, or Commerce are eligible to apply."]
+    },
+    {
+      "tag": "hostel",
+      "patterns": ["hostel", "hostel facility", "accommodation", "stay", "hostel available", "boys hostel", "girls hostel", "boarding"],
+      "responses": ["For hostel details, please contact the college directly at 9900155129."]
+    },
+    {
+      "tag": "facilities",
+      "patterns": ["facilities", "college facilities", "infrastructure", "campus", "what facilities", "amenities", "campus facilities"],
+      "responses": ["The college provides modern classrooms, a well-stocked library, computer labs, and other academic facilities."]
+    },
+    {
+      "tag": "admission",
+      "patterns": ["admission", "how to apply", "apply", "joining process", "admission process", "how to get admission", "admission open", "new admission"],
+      "responses": ["You can visit the college or contact the admission office for the application process. Call us at 9900155129."]
+    },
+    {
+      "tag": "location",
+      "patterns": ["location", "address", "where is the college", "how to reach", "college address", "directions", "where are you located"],
+      "responses": ["The college is located Near Anand Hotel, SB Temple Road, Kalaburagi, Karnataka."]
+    },
+    {
+      "tag": "contact",
+      "patterns": ["contact", "phone number", "mobile number", "contact number", "how to contact", "helpline", "reach you"],
+      "responses": ["You can contact the college at 9900155129."]
+    },
+    {
+      "tag": "website",
+      "patterns": ["website", "college website", "official site", "online", "web address", "url"],
+      "responses": ["Visit the official website: https://vimt.co.in/"]
+    },
+    {
+      "tag": "bca_details",
+      "patterns": ["bca details", "bca course", "what is bca", "bca syllabus", "bca duration", "bca subjects"],
+      "responses": ["BCA (Bachelor of Computer Applications) is a 3-year degree program focused on computer science, programming, databases, and software development."]
+    },
+    {
+      "tag": "bbm_details",
+      "patterns": ["bbm details", "bbm course", "what is bbm", "bbm syllabus", "bbm duration", "bbm subjects"],
+      "responses": ["BBM (Bachelor of Business Management) is a 3-year degree covering management, marketing, finance, and business communication."]
+    },
+    {
+      "tag": "bcom_details",
+      "patterns": ["bcom details", "bcom course", "what is bcom", "bcom syllabus", "bcom duration", "bcom subjects"],
+      "responses": ["BCom (Bachelor of Commerce) is a 3-year degree covering accounting, economics, taxation, and commerce fundamentals."]
+    },
+    {
+      "tag": "duration",
+      "patterns": ["duration", "how many years", "course duration", "how long is the course", "years of study"],
+      "responses": ["All programs (BCA, BBM, BCom) are 3-year undergraduate degree courses."]
+    },
+    {
+      "tag": "scholarship",
+      "patterns": ["scholarship", "financial aid", "fee waiver", "scholarship available", "any scholarships", "discount on fees"],
+      "responses": ["Scholarships are available for eligible students. Please contact the admission office at 9900155129 for details."]
+    },
+    {
+      "tag": "placement",
+      "patterns": ["placement", "job placement", "campus placement", "hiring", "companies visit", "placement cell", "job after course"],
+      "responses": ["VIMT has a dedicated placement cell that assists students with career opportunities and campus placements."]
+    },
+    {
+      "tag": "library",
+      "patterns": ["library", "books", "reading room", "library facility", "digital library"],
+      "responses": ["The college has a well-equipped library with a wide range of academic books, journals, and digital resources."]
+    },
+    {
+      "tag": "computer_lab",
+      "patterns": ["computer lab", "lab", "computers", "lab facility", "how many computers"],
+      "responses": ["VIMT has a fully equipped computer laboratory with high-speed internet access for practical sessions."]
+    },
+    {
+      "tag": "principal",
+      "patterns": ["principal", "who is principal", "head of college", "director", "college head"],
+      "responses": ["For information about the principal or management, please visit https://vimt.co.in/ or contact 9900155129."]
+    },
+    {
+      "tag": "staff",
+      "patterns": ["staff", "faculty", "teachers", "professors", "teaching staff", "how many teachers"],
+      "responses": ["VIMT has experienced and qualified faculty members dedicated to quality education. Visit https://vimt.co.in/ for the faculty list."]
+    },
+    {
+      "tag": "exam",
+      "patterns": ["exam", "examination", "when is exam", "exam schedule", "exam dates", "semester exam"],
+      "responses": ["Exam schedules are announced by the university. Please check with the college office or visit the official website for updates."]
+    },
+    {
+      "tag": "result",
+      "patterns": ["result", "results", "exam results", "how to check result", "marks"],
+      "responses": ["Results are published by the university. Please check the official college website or contact the office for result updates."]
+    },
+    {
+      "tag": "attendance",
+      "patterns": ["attendance", "minimum attendance", "attendance required", "attendance percentage", "how much attendance"],
+      "responses": ["A minimum of 75% attendance is required as per university norms. Regular attendance is mandatory."]
+    },
+    {
+      "tag": "college_timing",
+      "patterns": ["timing", "college timing", "college hours", "what time does college start", "when does college open", "college schedule"],
+      "responses": ["College timings are generally from 9:00 AM to 4:30 PM, Monday to Saturday."]
+    },
+    {
+      "tag": "holiday",
+      "patterns": ["holiday", "holidays", "college holiday", "holiday list", "when is holiday"],
+      "responses": ["Holidays are announced as per the academic calendar. Please contact the college office for the holiday schedule."]
+    },
+    {
+      "tag": "university",
+      "patterns": ["university", "affiliated university", "which university", "university name", "board"],
+      "responses": ["VIMT is affiliated with Gulbarga University, Kalaburagi."]
+    },
+    {
+      "tag": "affiliation",
+      "patterns": ["affiliation", "recognized", "approved", "ugc approved", "government recognized"],
+      "responses": ["VIMT is recognized and affiliated with Gulbarga University and approved by the Government of Karnataka."]
+    },
+    {
+      "tag": "sports",
+      "patterns": ["sports", "games", "sports facility", "playground", "cricket", "football", "indoor games"],
+      "responses": ["VIMT encourages sports activities and provides facilities for indoor and outdoor games for students."]
+    },
+    {
+      "tag": "events",
+      "patterns": ["events", "college events", "cultural events", "fest", "annual day", "techfest", "activities"],
+      "responses": ["VIMT organizes various cultural, technical, and sports events throughout the academic year. Stay tuned to the website for updates."]
+    },
+    {
+      "tag": "canteen",
+      "patterns": ["canteen", "food", "cafeteria", "mess", "lunch", "eating facility"],
+      "responses": ["The college has a canteen facility providing affordable and hygienic food for students."]
+    },
+    {
+      "tag": "transport",
+      "patterns": ["transport", "bus facility", "college bus", "how to reach college", "transportation"],
+      "responses": ["For transport and bus facility details, please contact the college at 9900155129."]
+    },
+    {
+      "tag": "internship",
+      "patterns": ["internship", "industrial training", "training", "practical training", "project training"],
+      "responses": ["VIMT encourages students to take up internships and industrial training as part of their curriculum."]
+    },
+    {
+      "tag": "project",
+      "patterns": ["project", "final year project", "student project", "project submission"],
+      "responses": ["Final year students are required to complete a project as part of their curriculum. Faculty will guide you through the process."]
+    },
+    {
+      "tag": "certificate",
+      "patterns": ["certificate", "degree certificate", "provisional certificate", "bonafide certificate", "tc", "transfer certificate"],
+      "responses": ["For certificates like bonafide, TC, or degree certificates, please contact the college administrative office."]
+    },
+    {
+      "tag": "id_card",
+      "patterns": ["id card", "student id", "identity card", "college id"],
+      "responses": ["Student ID cards are issued at the beginning of the academic year. Contact the office if you need a duplicate."]
+    },
+    {
+      "tag": "fee_payment",
+      "patterns": ["fee payment", "how to pay fees", "online payment", "fee due date", "pay fees"],
+      "responses": ["Fees can be paid at the college office. For online payment options, please contact the administration at 9900155129."]
+    },
+    {
+      "tag": "semester",
+      "patterns": ["semester", "how many semesters", "semester system", "total semesters"],
+      "responses": ["Each 3-year program consists of 6 semesters — 2 semesters per academic year."]
+    },
+    {
+      "tag": "revaluation",
+      "patterns": ["revaluation", "rechecking", "re-evaluation", "apply for revaluation"],
+      "responses": ["Revaluation requests are handled by the university. Please contact the college exam cell for the process and deadlines."]
+    },
+    {
+      "tag": "backlog",
+      "patterns": ["backlog", "arrear", "failed subject", "repeat exam", "supplementary exam"],
+      "responses": ["Students with backlogs can appear for supplementary exams conducted by the university. Contact the exam cell for details."]
+    },
+    {
+      "tag": "online_classes",
+      "patterns": ["online classes", "e-learning", "virtual classes", "online study material", "digital learning"],
+      "responses": ["VIMT provides access to online learning resources. Contact the college for details on e-learning platforms used."]
+    },
+    {
+      "tag": "workshop",
+      "patterns": ["workshop", "seminar", "training program", "guest lecture", "skill development"],
+      "responses": ["VIMT regularly conducts workshops, seminars, and guest lectures to enhance students' skills and knowledge."]
+    },
+    {
+      "tag": "nss",
+      "patterns": ["nss", "national service scheme", "social service", "volunteer", "community service"],
+      "responses": ["VIMT has an active NSS unit that encourages students to participate in community service and social activities."]
+    },
+    {
+      "tag": "anti_ragging",
+      "patterns": ["ragging", "anti ragging", "ragging complaint", "safe campus"],
+      "responses": ["VIMT has a strict anti-ragging policy. The campus is safe and student-friendly. Any complaints can be reported to the principal's office."]
+    },
+    {
+      "tag": "grievance",
+      "patterns": ["grievance", "complaint", "student complaint", "issue", "problem in college"],
+      "responses": ["Students can raise grievances through the college grievance committee. Contact the office or visit https://vimt.co.in/ for more details."]
+    },
+    {
+      "tag": "wifi",
+      "patterns": ["wifi", "internet", "wi-fi", "internet facility", "network"],
+      "responses": ["VIMT provides Wi-Fi connectivity on campus for students and staff."]
+    },
+    {
+      "tag": "about_college",
+      "patterns": ["about college", "tell me about vimt", "what is vimt", "college info", "college history", "about vimt"],
+      "responses": ["Vivekanand Institute of Management is a reputed institution in Kalaburagi offering quality undergraduate education in BCA, BBM, and BCom programs."]
+    },
+    {
+      "tag": "management",
+      "patterns": ["management", "college management", "trust", "founder", "who runs the college"],
+      "responses": ["For details about the college management and trust, please visit https://vimt.co.in/"]
+    },
+    {
+      "tag": "admission_documents",
+      "patterns": ["documents required", "what documents", "admission documents", "which certificates needed", "papers required"],
+      "responses": ["Typically required documents: 10th & 12th marksheets, transfer certificate, Aadhaar card, passport-size photos, and caste certificate (if applicable)."]
+    },
+    {
+      "tag": "last_date",
+      "patterns": ["last date", "admission last date", "deadline", "closing date", "when is last date"],
+      "responses": ["Admission last dates vary each year. Please contact the admission office at 9900155129 for the current deadline."]
+    },
+    {
+      "tag": "age_limit",
+      "patterns": ["age limit", "maximum age", "minimum age", "age criteria", "how old"],
+      "responses": ["There is generally no strict age limit for undergraduate admissions. Students who have completed 12th standard are eligible."]
+    },
+    {
+      "tag": "bot_identity",
+      "patterns": ["who are you", "what are you", "are you a bot", "are you human", "your name"],
+      "responses": ["I'm the VIMT College Assistant Chatbot, here to help you with all your queries about Vivekanand Institute of Management!"]
+    },
+    {
+      "tag": "help",
+      "patterns": ["help", "what can you do", "how can you help", "options", "menu", "what do you know"],
+      "responses": ["I can help you with: courses, fees, admission, facilities, faculty, exams, placements, hostel, contact info, and much more! Just ask away."]
+    }
+  ]
+}

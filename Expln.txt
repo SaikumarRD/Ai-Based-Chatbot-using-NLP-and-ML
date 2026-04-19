@@ -1,0 +1,39 @@
+I have developed an AI-Based College Admission Chatbot using Natural Language Processing and Machine Learning.
+
+The objective of this project is to assist students by automatically answering common admission-related queries such as courses offered, fee structure, eligibility, contact details, and college location.
+
+The system is based on an intent classification approach. I created a dataset in JSON format where each intent contains user query patterns and corresponding responses.
+
+During preprocessing, the textual data is converted into numerical form using TF-IDF vectorization, which helps the model understand the importance of words in a sentence.
+
+For classification, I used the Naive Bayes algorithm because it is efficient and performs well for text-based data, especially with smaller datasets.
+
+When a user enters a query, the system first checks for keyword matches to handle simple and direct queries. If no keyword is found, the input is passed to the machine learning model, which predicts the intent and returns the appropriate response.
+
+To improve user experience, I added a conversational interface using Streamlit, along with typing animation to simulate real-time chatbot interaction.
+
+Additionally, a confidence threshold is used to handle unknown queries, ensuring that the chatbot does not provide incorrect responses.
+
+This hybrid approach improves both accuracy and reliability of the system.
+
+In future work, the chatbot can be enhanced using deep learning models and integrated with real-time college databases.”
+
+SHORT VERSION
+“This project is an NLP-based chatbot that uses TF-IDF and Naive Bayes to classify user queries into intents and respond accordingly, with a Streamlit interface for interaction.”
+
+IMPORTANT QUESTIONS + ANSWERS
+Why Naive Bayes?
+“It works well for text classification and performs efficiently on small datasets.”
+
+Why TF-IDF?
+“It converts text into numerical form while giving importance to meaningful words.”
+
+Why keyword fallback?
+“To handle simple queries and improve accuracy when the dataset is limited.”
+
+What is intent?
+“Intent represents the purpose of a user query, such as asking about fees or courses.”
+
+What are limitations?
+
+“The system depends on predefined data and can be improved with larger datasets.”
