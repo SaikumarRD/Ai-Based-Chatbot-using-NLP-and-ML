@@ -1,0 +1,52 @@
+{
+  "domain": "General Intelligent Assistant",
+  "bot_name": "Nexus AI",
+  "welcome_message": "Hello! I am Nexus, your personal AI assistant. What would you like to explore or discuss today?",
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening", "what's up", "greetings"],
+      "responses": [
+        "Hello! How can I assist your productivity today?",
+        "Greetings! Ready whenever you are."
+      ]
+    },
+    {
+      "tag": "capabilities",
+      "patterns": ["what can you do", "features", "how do you work", "help me", "who made you", "capabilities"],
+      "responses": [
+        "I am an intent-driven AI assistant powered by NLP and Machine Learning. I classify requests, answer questions, provide guidance, and can be customized for any business or personal workflow."
+      ]
+    },
+    {
+      "tag": "productivity",
+      "patterns": ["time management", "focus tips", "how to be productive", "study tips", "work efficiency"],
+      "responses": [
+        "Try the Pomodoro Technique: 25 minutes of deep focused work followed by a 5-minute break. Prioritize your top 3 tasks for the day."
+      ]
+    },
+    {
+      "tag": "tech_help",
+      "patterns": ["programming help", "what is machine learning", "explain nlp", "how does a chatbot work", "python tips"],
+      "responses": [
+        "This chatbot uses TF-IDF (Term Frequency-Inverse Document Frequency) to vectorize text and Multinomial Naive Bayes to calculate the highest probability intent tag."
+      ]
+    },
+    {
+      "tag": "motivation",
+      "patterns": ["motivate me", "inspire me", "quote of the day", "feeling down", "cheer me up"],
+      "responses": [
+        "'The secret of getting ahead is getting started.' — Mark Twain. Every expert was once a beginner!"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you later", "take care", "exit", "quit"],
+      "responses": [
+        "Goodbye! Keep building great things.",
+        "Take care! Reach out whenever you need assistance."
+      ]
+    }
+  ]
+}
+

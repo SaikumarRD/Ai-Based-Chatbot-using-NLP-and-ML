@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA 3D — Intelligent Intent AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Three.js from CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+  <!-- 3D Canvas Background -->
+  <div id="canvas-container"></div>
+
+  <!-- Ambient Light Orbs -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <!-- Main App Shell -->
+  <div class="app-layout">
+    
+    <!-- Header / Navbar -->
+    <header class="app-header glass-card">
+      <div class="brand">
+        <div class="status-indicator">
+          <span class="status-dot"></span>
+          <span class="status-pulse"></span>
+        </div>
+        <div class="brand-text">
+          <h1 id="bot-name">AURA AI</h1>
+          <span class="brand-subtitle" id="domain-badge">General Assistant</span>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <!-- Domain Switcher Dropdown -->
+        <div class="domain-selector-wrapper">
+          <label for="domain-select" class="sr-only">Domain</label>
+          <select id="domain-select" class="custom-select">
+            <option value="college">🎓 College Admission</option>
+            <option value="ecommerce">🛍️ E-Commerce Store</option>
+            <option value="general" selected>🧠 General Assistant</option>
+            <option value="upload">📁 + Upload Custom JSON</option>
+          </select>
+          <input type="file" id="json-file-input" accept=".json" style="display: none;">
+        </div>
+
+        <!-- Voice Toggle -->
+        <button id="tts-toggle" class="icon-btn" title="Toggle Voice Speech Output" aria-label="Toggle voice output">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          </svg>
+        </button>
+
+        <!-- Clear Chat -->
+        <button id="clear-chat" class="icon-btn" title="Clear Conversation" aria-label="Clear chat">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Chat Workspace -->
+    <main class="chat-viewport">
+      
+      <!-- 3D Neural Avatar Hero Banner -->
+      <div class="avatar-hero">
+        <div class="avatar-meta">
+          <span class="tech-badge">TF-IDF &bull; Multinomial Naive Bayes</span>
+          <p class="hero-tagline">Ask anything in natural language. Powered by intent classification.</p>
+        </div>
+      </div>
+
+      <!-- Messages Stream -->
+      <div class="messages-container" id="messages-container">
+        <!-- Messages will be dynamically rendered here -->
+      </div>
+
+      <!-- Suggestions Carousel -->
+      <div class="suggestions-bar" id="suggestions-bar">
+        <!-- Chips inserted via JavaScript -->
+      </div>
+
+      <!-- Interactive Input Area -->
+      <div class="input-container glass-card">
+        <button id="mic-btn" class="mic-button" title="Speak via Microphone (Voice Input)" aria-label="Voice input">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+            <line x1="12" y1="19" x2="12" y2="23"></line>
+            <line x1="8" y1="23" x2="16" y2="23"></line>
+          </svg>
+        </button>
+
+        <textarea 
+          id="user-input" 
+          rows="1" 
+          placeholder="Ask a question or type a query..." 
+          autocomplete="off"
+        ></textarea>
+
+        <button id="send-btn" class="send-button" title="Send Query" aria-label="Send message">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </div>
+
+      <footer class="app-footer">
+        <span>AURA AI &bull; Customizable NLP Chatbot Engine &bull; Modular Architecture</span>
+      </footer>
+    </main>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+

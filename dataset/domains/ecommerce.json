@@ -1,0 +1,67 @@
+{
+  "domain": "E-Commerce Customer Support",
+  "bot_name": "Nova Commerce AI",
+  "welcome_message": "Hello! I am your Nova shopping assistant. How can I help you with orders, shipping, or returns today?",
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening", "howdy", "anyone there"],
+      "responses": [
+        "Hello! Welcome to Nova Store. How may I assist your shopping today?",
+        "Hi there! Looking for an order update or product assistance?"
+      ]
+    },
+    {
+      "tag": "order_tracking",
+      "patterns": ["track my order", "where is my package", "order status", "delivery status", "check order", "when will it arrive"],
+      "responses": [
+        "You can track your package by entering your Order ID on our Track Order page, or tell me your 8-digit order number.",
+        "Your order is currently being processed. Deliveries typically arrive within 3-5 business days."
+      ]
+    },
+    {
+      "tag": "shipping_info",
+      "patterns": ["shipping cost", "delivery charges", "free shipping", "how much is delivery", "shipping time", "express shipping"],
+      "responses": [
+        "Standard shipping is FREE on orders above $50. Standard delivery takes 3-5 business days, and Express delivery takes 1-2 days."
+      ]
+    },
+    {
+      "tag": "returns_refunds",
+      "patterns": ["return an item", "refund policy", "how to return", "exchange product", "money back", "cancel order"],
+      "responses": [
+        "We offer a 30-day hassle-free return policy. Items must be unused and in original packaging. Visit our Returns Portal to start a return."
+      ]
+    },
+    {
+      "tag": "payment_methods",
+      "patterns": ["payment options", "how can i pay", "accept credit cards", "paypal", "apple pay", "cash on delivery"],
+      "responses": [
+        "We accept Visa, MasterCard, American Express, PayPal, Apple Pay, Google Pay, and Cash on Delivery in select regions."
+      ]
+    },
+    {
+      "tag": "discounts_coupons",
+      "patterns": ["discount code", "coupon", "promo code", "any offers", "sale", "vouchers"],
+      "responses": [
+        "Use promo code 'WELCOME10' at checkout to receive 10% off your first order!"
+      ]
+    },
+    {
+      "tag": "support_contact",
+      "patterns": ["talk to human", "contact support", "customer care number", "agent", "help desk", "email support"],
+      "responses": [
+        "You can reach our 24/7 support team at support@novastore.com or call toll-free at 1-800-555-NOVA."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "thanks bye", "see you later", "exit"],
+      "responses": [
+        "Thank you for shopping with Nova! Have a wonderful day.",
+        "Goodbye! Feel free to reach back out anytime."
+      ]
+    }
+  ]
+}
+
